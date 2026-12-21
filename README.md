@@ -69,6 +69,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Video
 
 - [OpenAI Sora](https://openai.com/sora) – High-fidelity generative video model.
+- [Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) – MIT-licensed MCP client for generating video with text and image, video or audio references via the metered Ace Data Cloud API.
 - [Stable Video Diffusion](https://github.com/Stability-AI/stable-video-diffusion) – Diffusion-based video generation.
 - [Runway Gen-2](https://runwayml.com/) – Commercial multimodal video generation engine.
 - [VideoCLIP](https://github.com/facebookresearch/fairseq/tree/main/examples/video) – Video–text embedding framework.
